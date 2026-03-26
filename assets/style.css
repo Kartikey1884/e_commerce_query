@@ -1,0 +1,114 @@
+/* ------------------------------------------------ */
+/* GLOBAL PAGE STYLING */
+/* ------------------------------------------------ */
+
+html, body, [class*="css"]  {
+    font-family: "Inter", sans-serif;
+}
+
+
+/* Add more breathing space on the page */
+
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    max-width: 900px;
+}
+
+
+/* ------------------------------------------------ */
+/* HEADER */
+/* ------------------------------------------------ */
+
+h1, h2, h3 {
+    font-weight: 600;
+}
+
+
+/* ------------------------------------------------ */
+/* CHAT MESSAGE STYLING */
+/* ------------------------------------------------ */
+
+.stChatMessage {
+    border-radius: 12px;
+    padding: 12px;
+}
+
+
+/* User message */
+
+.stChatMessage[data-testid="chat-message-user"] {
+    background-color: #8d0d0d;
+    border-radius: 12px;
+}
+
+
+/* Assistant message */
+
+.stChatMessage[data-testid="chat-message-assistant"] {
+    background-color: #52147e;
+    border-radius: 12px;
+}
+
+
+/* ------------------------------------------------ */
+/* SIDEBAR */
+/* ------------------------------------------------ */
+
+[data-testid="stSidebar"] {
+    background-color: #0b671e;
+}
+
+
+/* Sidebar titles */
+
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3 {
+    font-weight: 600;
+}
+
+
+/* ------------------------------------------------ */
+/* INPUT BOX */
+/* ------------------------------------------------ */
+
+textarea {
+    border-radius: 10px !important;
+}
+
+
+/* ------------------------------------------------ */
+/* BUTTONS */
+/* ------------------------------------------------ */
+
+button {
+    border-radius: 8px !important;
+}
+
+
+/* ------------------------------------------------ */
+/* STATUS BOX */
+/* ------------------------------------------------ */
+
+[data-testid="stStatusWidget"] {
+    border-radius: 12px;
+}
+
+
+/* ------------------------------------------------ */
+/* SCROLLBAR */
+/* ------------------------------------------------ */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #456d9e;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
